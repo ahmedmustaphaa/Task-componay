@@ -1,0 +1,15 @@
+{
+  "hero": {
+    "placeholder": "ENTER JOB TITLE, KEYWORDS OR MAISON",
+    "button": "OK"
+  },
+  "share": {
+    "title": "Finance",
+    "leftTitle": "Key Figures",
+    "leftDesc": "Group key financial data.",
+    "price": "216.50€",
+    "priceLabel": "Share Price",
+    "rightTitle": "Kering Share",
+    "rightDesc": "All info about Kering share (dividends, quotes, history)."
+  }
+}

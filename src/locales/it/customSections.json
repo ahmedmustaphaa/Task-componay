@@ -1,0 +1,22 @@
+{
+  "hero": {
+    "placeholder": "ENTREZ UN POSTE, DES MOTS CLÉS OU UNE MAISON",
+    "button": "OK"
+  },
+  "share": {
+    "finance": "Finance",
+    "leftBox": {
+      "title": "Chiffres clés",
+      "desc": "Données financières clés du groupe."
+    },
+    "rightBox": {
+      "title": "Action Kering",
+      "desc": "Toutes les infos sur l’action Kering (dividendes, cotations, historique)."
+    },
+    "priceLabel": "Cours de l'action",
+    "price": "216,50€"
+  },
+  "video": {
+    "label": "Découvrir la vidéo"
+  }
+}

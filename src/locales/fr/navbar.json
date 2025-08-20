@@ -1,0 +1,18 @@
+{
+  "sharePrice": "Cours de l'action",
+  "joinUs": "Rejoignez-nous",
+  "menu": {
+    "group": "Groupe",
+    "houses": "Maisons",
+    "talent": "Talent",
+    "sustainability": "Durabilité",
+    "finance": "Finance",
+    "press": "Presse"
+  },
+  "languages": {
+    "en": "EN",
+    "fr": "FR",
+    "it": "IT",
+    "ar": "AR"
+  }
+}

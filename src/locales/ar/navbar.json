@@ -1,0 +1,18 @@
+{
+  "sharePrice": "سعر السهم",
+  "joinUs": "انضم إلينا",
+  "menu": {
+    "group": "المجموعة",
+    "houses": "البيوت",
+    "talent": "المواهب",
+    "sustainability": "الاستدامة",
+    "finance": "المالية",
+    "press": "الصحافة"
+  },
+  "languages": {
+    "en": "EN",
+    "fr": "FR",
+    "it": "IT",
+    "ar": "AR"
+  }
+}

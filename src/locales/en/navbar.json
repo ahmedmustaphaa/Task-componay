@@ -1,0 +1,18 @@
+{
+  "sharePrice": "Share PRICE",
+  "joinUs": "Join Us",
+  "menu": {
+    "group": "Group",
+    "houses": "Houses",
+    "talent": "Talent",
+    "sustainability": "Sustainability",
+    "finance": "Finance",
+    "press": "Press"
+  },
+  "languages": {
+    "en": "EN",
+    "fr": "FR",
+    "it": "IT",
+    "ar": "AR"
+  }
+}

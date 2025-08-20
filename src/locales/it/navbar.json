@@ -1,0 +1,18 @@
+{
+  "sharePrice": "Prezzo delle azioni",
+  "joinUs": "Unisciti a noi",
+  "menu": {
+    "group": "Gruppo",
+    "houses": "Case",
+    "talent": "Talento",
+    "sustainability": "Sostenibilità",
+    "finance": "Finanza",
+    "press": "Stampa"
+  },
+  "languages": {
+    "en": "EN",
+    "fr": "FR",
+    "it": "IT",
+    "ar": "AR"
+  }
+}
